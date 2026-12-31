@@ -1,0 +1,13 @@
+streamlit>=1.60
+pandas>=2.0
+numpy
+akshare
+requests
+lxml
+ta
+plotly
+mplfinance
+pypinyin
+backtrader==1.9.78.123
+openpyxl
+xlrd
